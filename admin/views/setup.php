@@ -81,7 +81,7 @@ $ovebotai_agent_settings_url  = $ovebotai_oauth->get_agent_settings_url();
 				<h2><?php esc_html_e( 'Connect your store to Ovebot.ai', 'ovebot-ai-chatbot-sales-agent' ); ?></h2>
 				<p class="ovebotai-lead">
 					<?php esc_html_e( 'Your AI agent learns your store and answers customers 24/7, in any language.', 'ovebot-ai-chatbot-sales-agent' ); ?><br>
-					<strong><?php esc_html_e( 'Free plan for the first 200 stores. No credit card.', 'ovebot-ai-chatbot-sales-agent' ); ?></strong>
+					<strong><?php esc_html_e( 'Start with a 14-day free trial.', 'ovebot-ai-chatbot-sales-agent' ); ?></strong>
 				</p>
 
 				<!-- A connect failure's message is injected here by setup.js
@@ -90,7 +90,7 @@ $ovebotai_agent_settings_url  = $ovebotai_oauth->get_agent_settings_url();
 				<div class="ovebotai-connect-box">
 					<div class="ovebotai-connect-actions">
 						<a href="<?php echo esc_url( Ovebotai_OAuth::get_register_url() ); ?>" target="_blank" rel="noopener noreferrer" class="button ovebotai-btn-trial">
-							<?php esc_html_e( 'Start Free', 'ovebot-ai-chatbot-sales-agent' ); ?> <span aria-hidden="true">&rarr;</span>
+							<?php esc_html_e( 'Start free trial', 'ovebot-ai-chatbot-sales-agent' ); ?> <span aria-hidden="true">&rarr;</span>
 						</a>
 						<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 							<input type="hidden" name="action" value="ovebotai_connect">

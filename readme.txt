@@ -8,11 +8,11 @@ Stable tag: 1.1.0
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
-Free AI chatbot & live chat for WordPress and WooCommerce. Answers from your content, recommends products, tracks orders. No credit card needed.
+AI chatbot & live chat for WordPress and WooCommerce. Answers from your content, recommends products, tracks orders.
 
 == Description ==
 
-🎯 **Free AI chatbot with live chat for WordPress & WooCommerce — answers customer questions 24/7 from your own content, recommends products and tracks orders. Free plan for the first 200 stores, no credit card.**
+🎯 **AI chatbot with live chat for WordPress & WooCommerce — answers customer questions 24/7 from your own content, recommends products and tracks orders.**
 
 🤖 **Ovebot — an AI chatbot that knows your store**
 
@@ -106,14 +106,14 @@ Ovebot was built with EU privacy rules in the design, not bolted on:
 
 The widget loads from a single lightweight script, asynchronously in the footer. Nothing is added to your pages while the chat is switched off.
 
-= 🆓 Free plan — early access, first 200 stores =
+= 🆓 14-day free trial =
 
-The plugin itself is free and fully functional: nothing in its code is locked behind a licence key, a trial period or a paid tier. The AI processing runs on the Ovebot.ai service, whose **free plan** — the one the setup wizard signs you up for — includes 100 AI replies per month, free forever, with no credit card and no time limit. Ovebot.ai is in early access, so the free plan is currently offered to the first 200 stores; paid plans with higher allowances are available at any time. If you ever use up the monthly allowance, the chat switches to contact-collection mode and the AI resumes when the allowance resets — see the FAQ for details.
+New Ovebot.ai accounts start with a 14-day free trial of the service. The plugin itself has nothing locked behind a licence key or a paid tier; the trial and any paid plan apply only to the hosted Ovebot.ai service that runs the AI.
 
 = 🚀 Getting started =
 
 1. Install and activate the plugin
-2. Connect an existing Ovebot.ai account from the setup wizard, or create a free one
+2. Connect an existing Ovebot.ai account from the setup wizard, or create a new one
 3. Pick your pages for the knowledge base, style your widget, and go live
 
 Want to see it first? Paste your site URL at [demo.ovebot.ai](https://demo.ovebot.ai) — no signup.
@@ -124,7 +124,7 @@ Ovebot and Ovesio are names of Aweb Design SRL, the author of this plugin. WooCo
 
 == External services ==
 
-This plugin relies on the Ovebot.ai service, operated by Aweb Design SRL. The AI processing cannot be performed locally by the plugin: understanding a visitor's question and generating an answer requires large language models running on Ovebot.ai's servers. An Ovebot.ai account is required; the setup wizard can create a free one for you.
+This plugin relies on the Ovebot.ai service, operated by Aweb Design SRL. The AI processing cannot be performed locally by the plugin: understanding a visitor's question and generating an answer requires large language models running on Ovebot.ai's servers. An Ovebot.ai account is required; the setup wizard can create one for you.
 
 The same terms and policies cover all of the Ovebot.ai endpoints listed below:
 
@@ -140,7 +140,7 @@ Used to connect your site to your Ovebot.ai account over OAuth 2.0 (PKCE), and t
 
 What is sent, and when:
 
-* When you click **Connect** or **Start free** in the setup wizard, you are sent to `https://account.ovebot.ai/oauth/authorize` with your site's domain name, the WordPress admin URL to return to, and the requested permission scopes. You then sign in (or register) on Ovebot.ai and approve the connection there.
+* When you connect an existing account or create a new one in the setup wizard, you are sent to `https://account.ovebot.ai/oauth/authorize` with your site's domain name, the WordPress admin URL to return to, and the requested permission scopes. You then sign in (or register) on Ovebot.ai and approve the connection there.
 * Immediately after you approve, and afterwards roughly once an hour for as long as the connection lasts, the plugin posts to `https://account.ovebot.ai/oauth/token` to exchange the authorization code for access tokens and later to refresh them. Only the OAuth code / refresh token is sent.
 
 No visitor data and no store data are sent to this host.
@@ -193,7 +193,7 @@ If no supported shipping plugin is installed, or none has produced a tracking nu
 
 1. Upload the plugin to `/wp-content/plugins/` or install it through the WordPress plugins screen.
 2. Activate the plugin.
-3. Go to **Settings → Ovebot.ai** and follow the setup wizard: connect an existing Ovebot.ai account, or create a free one from the wizard.
+3. Go to **Settings → Ovebot.ai** and follow the setup wizard: connect an existing Ovebot.ai account, or create a new one from the wizard.
 4. Choose the pages to sync into the knowledge base, customize the widget, and finish the wizard.
 
 The connection uses OAuth, so there are no API keys to copy and paste by hand.
@@ -202,19 +202,15 @@ The connection uses OAuth, so there are no API keys to copy and paste by hand.
 
 = Do I need an Ovebot.ai account? =
 
-Yes. The AI runs on Ovebot.ai's servers, so the plugin has to be connected to an account. You can create one from the setup wizard without leaving WordPress, and the free plan needs no payment details.
+Yes. The AI runs on Ovebot.ai's servers, so the plugin has to be connected to an account. You can create one from the setup wizard without leaving WordPress. New accounts start with a 14-day free trial.
 
 = Does this work without WooCommerce? =
 
 Yes. The chat widget, the knowledge base and the live-chat handover work on any WordPress site, and WooCommerce is never required to install, activate or use the plugin. Two features only appear when WooCommerce is active: product recommendations from your catalog, and order-status lookup.
 
-= Is the plugin free? =
+= Can I try Ovebot before paying? =
 
-The plugin is free and fully functional — nothing in its code is locked, time-limited or gated behind a licence key. The AI processing is provided by the Ovebot.ai service, which has a free plan covering everything described here within that plan's allocated resources.
-
-= Does Ovebot cost anything to try? =
-
-No. The free plan includes 100 AI replies per month, free forever, with no credit card and no time limit. Ovebot.ai is in early access, so the free plan is currently offered to the first 200 stores. Paid plans with higher allowances are available at any time — that is a limit of the hosted service, not of this plugin, whose own code has no paid tier and no licence check.
+Yes. New Ovebot.ai accounts get a 14-day free trial. The trial and paid plans apply to the hosted Ovebot.ai service; the plugin's own code has no paid tier and no licence check.
 
 = Is Ovebot GDPR compliant? =
 

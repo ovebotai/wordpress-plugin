@@ -177,7 +177,7 @@
 	margin-top: 12px;
 }
 
-/* Stacked so a single button (Start Free) dominates, with the secondary
+/* Stacked so a single button (Start free trial) dominates, with the secondary
    action reading as a plain link underneath it. */
 .ovebotai-connect-actions {
 	display: flex;

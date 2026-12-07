@@ -100,7 +100,7 @@ if ( $ovebotai_is_connected && $ovebotai_workspace ) {
 							</button>
 						</form>
 						<a href="<?php echo esc_url( Ovebotai_OAuth::get_register_url() ); ?>" target="_blank" rel="noopener noreferrer" class="button ovebotai-btn-trial">
-							<?php esc_html_e( 'Start Free →', 'ovebot-ai-chatbot-sales-agent' ); ?>
+							<?php esc_html_e( 'Start free trial →', 'ovebot-ai-chatbot-sales-agent' ); ?>
 						</a>
 					</div>
 				</div>
