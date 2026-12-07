@@ -4,7 +4,7 @@ Tags: chatbot, ai, live chat, customer support, woocommerce
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -320,6 +320,10 @@ All of the plugin's options, cached feed data and knowledge-base id mappings are
 
 == Changelog ==
 
+= 1.1.1 =
+* The Ovebot.ai service now starts with a 14-day free trial: updated the setup wizard, the reconnect screen and the readme accordingly, and the sign-up link no longer requests a specific plan.
+* Added a translation template (.pot) and a Romanian translation.
+
 = 1.1.0 =
 * Add to cart from chat: new "Add to cart button" setting (on by default, synced to your Ovebot.ai account as `products.add_to_cart`). Recommended products can be added to the cart straight from the conversation through WooCommerce's own add-to-cart flow, so the mini-cart, notices and tracking events behave exactly as for a normal click, and the chat follows the visitor's cart as it changes.
 * Product feed: variable products are now published one row per variation (own image, price, stock, SKU and attributes), so the AI recommends and adds to the cart the exact combination. New optional `sku`, `gtin` (WooCommerce's native GTIN/UPC/EAN/ISBN field) and `additional_image_link` (gallery images) columns.
@@ -347,6 +351,9 @@ Readme file updated.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+* Sign-up now starts the Ovebot.ai 14-day free trial; Romanian translation added.
 
 = 1.1.0 =
 * Add-to-cart button in the chat, cart sync, variations in the product feed, SKU/GTIN/gallery columns and order lines in the purchase event.
